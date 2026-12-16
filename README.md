@@ -7,7 +7,7 @@
 <p align="center"><strong>NeurIPS 2026</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NeurIPS-2026-684B9B?style=flat-square" alt="NeurIPS 2026">
+  <img src="https://img.shields.io/badge/NeurIPS-2026-684B9B?style=flat-square" alt="NeurIPS 2026"> <a href="https://openreview.net/forum?id=Syljya6tdQ"><img src="https://img.shields.io/badge/Paper-OpenReview-8C1B13?style=flat-square" alt="Read the paper on OpenReview"></a>
   <a href="https://github.com/Linfeng-Tang/CoVisIT/tree/without-text">
     <img src="https://img.shields.io/badge/Code-Released-2EA44F?style=flat-square" alt="Code released">
   </a>
@@ -15,11 +15,11 @@
 
 <p align="center"><strong>High-resolution infrared generation with visible detail priors and low-resolution infrared thermal cues.</strong></p>
 
-> This is the official project repository for CoVisIT. It contains the project overview, paper figures, source code, environment requirements, and training and testing instructions. Pretrained CoVisIT checkpoints are available on Baidu Netdisk; a public paper link is not yet available.
+> This is the official project repository for CoVisIT. It contains the project overview, paper figures, source code, environment requirements, and training and testing instructions. Pretrained CoVisIT checkpoints are available on Baidu Netdisk. Read the [paper on OpenReview](https://openreview.net/forum?id=Syljya6tdQ).
 
 ## ✨ News
 
-- **[2026-09-25]** CoVisIT was accepted by **NeurIPS 2026**!
+- **[2026-09-25]** CoVisIT was accepted by **NeurIPS 2026**! The [paper is now available on OpenReview](https://openreview.net/forum?id=Syljya6tdQ).
 
 ## 🔎 Overview
 
@@ -236,7 +236,7 @@ test_results/
 ## 📦 Release Status
 
 - [x] Project overview and figures
-- [ ] Public paper link
+- [x] Public paper link
 - [x] Source code and environment requirements
 - [x] Pretrained models
 - [x] Training, inference, and evaluation instructions
@@ -252,7 +252,7 @@ If this work is useful for your research, please consider citing:
   title={CoVisIT: Cross-Modal Prior Guided Diffusion Model for Visible-to-Infrared Image Translation},
   author={Tang, Linfeng and Hu, Tong and Li, Zizhuo and Zhang, Hao and Xu, Han and Shao, Zhenfeng and Ma, Jiayi},
   booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
-  year={2026}
+  year={2026}, url={https://openreview.net/forum?id=Syljya6tdQ}
 }
 ```
 
